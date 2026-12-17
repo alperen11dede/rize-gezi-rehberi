@@ -117,24 +117,24 @@ Proje verisi `data/data.json` dosyasından `fetch` ile okunur.
 
 | Görsel | Dosya | Kaynak |
 |---|---|---|
-| Ana sayfa arka planı | `img/rize-hero.jpg` | KAYNAK_YAZILACAK |
-| Ayder Yaylası | `img/mekanlar/ayder-yaylasi.jpg` | KAYNAK_YAZILACAK |
-| Zilkale | `img/mekanlar/zilkale.jpg` | KAYNAK_YAZILACAK |
-| Fırtına Vadisi | `img/mekanlar/firtina-vadisi.jpg` | KAYNAK_YAZILACAK |
-| Tarihi Taş Köprüler | `img/mekanlar/tas-kopruler.jpg` | KAYNAK_YAZILACAK |
-| Palovit Şelalesi | `img/mekanlar/palovit-selalesi.jpg` | KAYNAK_YAZILACAK |
-| Kaçkar Dağı | `img/mekanlar/kackar-dagi.jpg` | KAYNAK_YAZILACAK |
-| Çağlayan Vadisi | `img/mekanlar/caglayan-vadisi.jpg` | KAYNAK_YAZILACAK |
-| Rize Kalesi | `img/mekanlar/rize-kalesi.jpg` | KAYNAK_YAZILACAK |
-| Ziraat Botanik Çay Bahçesi | `img/mekanlar/ziraat-cay-bahcesi.jpg` | KAYNAK_YAZILACAK |
-| Pokut Yaylası | `img/mekanlar/pokut-yaylasi.jpg` | KAYNAK_YAZILACAK |
-| Sal Yaylası | `img/mekanlar/sal-yaylasi.jpg` | KAYNAK_YAZILACAK |
-| Gito Yaylası | `img/mekanlar/gito-yaylasi.jpg` | KAYNAK_YAZILACAK |
-| Anzer Yaylası | `img/mekanlar/anzer-yaylasi.jpg` | KAYNAK_YAZILACAK |
-| Muhlama | `img/mekanlar/muhlama.jpg` | KAYNAK_YAZILACAK |
-| Hamsili Pilav | `img/mekanlar/hamsili-pilav.jpg` | KAYNAK_YAZILACAK |
-| Laz Böreği | `img/mekanlar/laz-boregi.jpg` | KAYNAK_YAZILACAK |
-| Karalahana Çorbası | `img/mekanlar/karalahana-corbasi.jpg` | KAYNAK_YAZILACAK |
+| Ana sayfa arka planı | `img/rize-hero.jpg` | https://haberdar61.com/foto-galeri/rizeden-esinlenen-uc-karadeniz-manzarasi-46 |
+| Ayder Yaylası | `img/mekanlar/ayder-yaylasi.jpg` | https://avatars.mds.yandex.net/get-altay/17637863/2a0000019c5dbf7bb8ffa177668d04d72416/XXXL |
+| Zilkale | `img/mekanlar/zilkale.jpg` | https://avatars.mds.yandex.net/get-altay/18100231/2a0000019eabb0f1101ab996d9b29f713bf0/orig |
+| Fırtına Vadisi | `img/mekanlar/firtina-vadisi.jpg` | https://ayder.com.tr/lokasyon/firtina-deresi/1097 |
+| Tarihi Taş Köprüler | `img/mekanlar/tas-kopruler.jpg` | https://www.tripadvisor.com.tr/Attractions-g2194945-Activities-c47-t5-Camlihemsin_Rize_Province_Turkish_Black_Sea_Coast.html |
+| Palovit Şelalesi | `img/mekanlar/palovit-selalesi.jpg` | https://www.tripadvisor.com.tr/Attraction_Review-g2194945-d10721743-Reviews-or40-Palovit_Selalesi-Camlihemsin_Rize_Province_Turkish_Black_Sea_Coast.html |
+| Kaçkar Dağı | `img/mekanlar/kackar-dagi.jpg` | https://goturkiye.com/tr/walking/dogu-karadeniz |
+| Çağlayan Vadisi | `img/mekanlar/caglayan-vadisi.jpg` | https://karadeniz.gov.tr/caglayan-vadisi/ |
+| Rize Kalesi | `img/mekanlar/rize-kalesi.jpg` | https://karadeniz.gov.tr/rize-kalesi/ |
+| Ziraat Botanik Çay Bahçesi | `img/mekanlar/ziraat-cay-bahcesi.jpg` | https://tr.pinterest.com/pin/ziraat-botanik-ay-bahesi--694609942510513682/ |
+| Pokut Yaylası | `img/mekanlar/pokut-yaylasi.jpg` | https://www.tripadvisor.com.tr/Attraction_Review-g27098448-d8674122-Reviews-or20-Pokut-Ortankoy_Rize_Province_Turkish_Black_Sea_Coast.html |
+| Sal Yaylası | `img/mekanlar/sal-yaylasi.jpg` | https://karadenizdagevleri.com.tr/pokut-sal-yayla-turu |
+| Gito Yaylası | `img/mekanlar/gito-yaylasi.jpg` | https://vaveylaturizm.com/gito-elevit-yaylasi-turu |
+| Anzer Yaylası | `img/mekanlar/anzer-yaylasi.jpg` | https://www.aa.com.tr/tr/turkiye/anzer-balinin-kilogrami-bin-lira-oldu/1525272 |
+| Muhlama | `img/mekanlar/muhlama.jpg` | https://fotopan.com/fotograf/yayla-sofras-nda-kuymak-34a99ca7 |
+| Hamsili Pilav | `img/mekanlar/hamsili-pilav.jpg` | https://www.hurriyet.com.tr/lezizz/hamsili-pilav-tarifi-43335099 |
+| Laz Böreği | `img/mekanlar/laz-boregi.jpg` | https://ye-mek.net/tarif/laz-boregi |
+| Karalahana Çorbası | `img/mekanlar/karalahana-corbasi.jpg` | https://yemek.com/tarif/karalahana-corbasi/ |
 
 ## Yerelde çalıştırma
 
