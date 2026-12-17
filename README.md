@@ -34,7 +34,7 @@ rize-gezi-rehberi/
 │   ├── favoriler.js   # favori listesi
 │   └── iletisim.js    # form doğrulama + taslak
 ├── data/data.json     # 17 yerin verisi
-└── img/               # logo, ana sayfa fotoğrafı, yedek çizimler, ekran görüntüleri
+└── img/               # logo, ana sayfa fotoğrafı, mekanlar/ (yer fotoğrafları), yedek çizimler, ekran görüntüleri
 ```
 
 ## Gereksinimlerin karşılandığı yerler
@@ -111,12 +111,30 @@ Proje verisi `data/data.json` dosyasından `fetch` ile okunur.
 
 ## Görseller ve kaynakları
 
-| Görsel | Kaynak |
-|---|---|
-| Logo (`img/logo.svg`) | Claude (yapay zekâ) ile SVG olarak çizildi |
-| Ana sayfa arka planı (`img/rize-hero.jpg`) | KAYNAK_YAZILACAK |
-| Yer fotoğrafları (`data/data.json` → `gorsel`) | İnternetten bağlantı ile kullanıldı: KAYNAK_YAZILACAK |
-| Yedek çizimler (`img/doga.svg`, `yayla.svg`, `tarih.svg`, `lezzet.svg`) | Claude (yapay zekâ) ile SVG olarak çizildi |
+**Logo ve çizimler:** `img/logo.svg` ile yedek çizimler (`img/doga.svg`, `yayla.svg`, `tarih.svg`, `lezzet.svg`) Claude (yapay zekâ) ile SVG olarak çizildi.
+
+**Fotoğraflar:** Aşağıdaki fotoğraflar internetten alınmıştır; telif hakları sahiplerine aittir ve yalnızca eğitim amaçlı bu ders projesinde kullanılmıştır.
+
+| Görsel | Dosya | Kaynak |
+|---|---|---|
+| Ana sayfa arka planı | `img/rize-hero.jpg` | KAYNAK_YAZILACAK |
+| Ayder Yaylası | `img/mekanlar/ayder-yaylasi.jpg` | KAYNAK_YAZILACAK |
+| Zilkale | `img/mekanlar/zilkale.jpg` | KAYNAK_YAZILACAK |
+| Fırtına Vadisi | `img/mekanlar/firtina-vadisi.jpg` | KAYNAK_YAZILACAK |
+| Tarihi Taş Köprüler | `img/mekanlar/tas-kopruler.jpg` | KAYNAK_YAZILACAK |
+| Palovit Şelalesi | `img/mekanlar/palovit-selalesi.jpg` | KAYNAK_YAZILACAK |
+| Kaçkar Dağı | `img/mekanlar/kackar-dagi.jpg` | KAYNAK_YAZILACAK |
+| Çağlayan Vadisi | `img/mekanlar/caglayan-vadisi.jpg` | KAYNAK_YAZILACAK |
+| Rize Kalesi | `img/mekanlar/rize-kalesi.jpg` | KAYNAK_YAZILACAK |
+| Ziraat Botanik Çay Bahçesi | `img/mekanlar/ziraat-cay-bahcesi.jpg` | KAYNAK_YAZILACAK |
+| Pokut Yaylası | `img/mekanlar/pokut-yaylasi.jpg` | KAYNAK_YAZILACAK |
+| Sal Yaylası | `img/mekanlar/sal-yaylasi.jpg` | KAYNAK_YAZILACAK |
+| Gito Yaylası | `img/mekanlar/gito-yaylasi.jpg` | KAYNAK_YAZILACAK |
+| Anzer Yaylası | `img/mekanlar/anzer-yaylasi.jpg` | KAYNAK_YAZILACAK |
+| Muhlama | `img/mekanlar/muhlama.jpg` | KAYNAK_YAZILACAK |
+| Hamsili Pilav | `img/mekanlar/hamsili-pilav.jpg` | KAYNAK_YAZILACAK |
+| Laz Böreği | `img/mekanlar/laz-boregi.jpg` | KAYNAK_YAZILACAK |
+| Karalahana Çorbası | `img/mekanlar/karalahana-corbasi.jpg` | KAYNAK_YAZILACAK |
 
 ## Yerelde çalıştırma
 
@@ -128,5 +146,5 @@ Bu projede **Claude (Anthropic)** yapay zekâ aracından yararlanılmıştır:
 
 - **Nerede:** Sayfa iskeleti, `css/style.css`, `js/` klasöründeki dosyaların ilk sürümü, `data/data.json` metin içeriği, logo ve `img/` içindeki SVG çizimler ve bu README'nin taslağı.
 - **Nasıl:** Ödev yönergesi araca verilip "şehir gezi rehberi" konusuyla tüm gereksinimleri karşılayan bir site istendi. Üretilen kod tarafımdan satır satır incelendi, tarayıcıda telefon ve masaüstü görünümünde test edildi ve düzenlendi.
-- **Kendi yaptığım değişiklikler:** Renk teması (`:root` değişkenleri), ana sayfa arka plan fotoğrafı, yer fotoğrafları, iletişim bilgileri ve alt bilgi metni.
+- **Kendi yaptığım değişiklikler:** Renk teması (`:root` değişkenleri), ana sayfa arka plan fotoğrafı, yer fotoğraflarının seçimi, iletişim bilgileri ve alt bilgi metni.
 - Mekan bilgileri genel tanıtım amaçlıdır; ziyaret öncesinde güncel durum resmî kaynaklardan kontrol edilmelidir.
