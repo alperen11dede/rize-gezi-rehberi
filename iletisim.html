@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rize Gezi Rehberi ile iletişime geçin.">
+  <title>İletişim | Rize Gezi Rehberi</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- main.js defer'sız: kayıtlı tema sayfa çizilmeden uygulanır -->
+  <script src="js/main.js"></script>
+  <script src="js/iletisim.js" defer></script>
+</head>
+<body>
+  <a class="icerige-atla" href="#icerik">İçeriğe atla</a>
+
+  <header class="site-header">
+    <div class="kapsayici header-ic">
+      <a href="index.html" class="logo">
+       <img src="img/logo.svg" alt="" width="34" height="34">
+        Rize Gezi Rehberi
+      </a>
+
+      <button type="button" class="menu-dugme" id="menuDugme" aria-expanded="false" aria-controls="anaMenu" aria-label="Menüyü aç">
+        <span class="menu-cizgi"></span>
+        <span class="menu-cizgi"></span>
+        <span class="menu-cizgi"></span>
+      </button>
+
+      <nav class="ana-menu" id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="mekanlar.html">Gezilecek Yerler</a></li>
+          <li><a href="favoriler.html">Favorilerim <span class="favori-sayac" id="favoriSayac" aria-label="favori sayısı">0</span></a></li>
+          <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+        <button type="button" class="tema-dugme" id="temaDugme">🌙 Karanlık mod</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik" class="kapsayici">
+    <section class="sayfa-baslik">
+      <h1>İletişim</h1>
+      <p>Rehbere eklenmesini istediğiniz bir yer mi var, ya da gezinizi planlarken bir sorunuz mu? Formu doldurun, size dönelim.</p>
+    </section>
+
+    <div class="iletisim-duzen">
+      <section aria-labelledby="formBaslik">
+        <h2 id="formBaslik" class="ekran-okuyucu">İletişim formu</h2>
+        <!-- novalidate: doğrulamayı JavaScript üstlenir; HTML nitelikleri yine de kurallardır -->
+        <form class="form" id="iletisimFormu" novalidate>
+          <div class="form-satir">
+            <div class="form-alan">
+              <label for="adSoyad">Ad Soyad *</label>
+              <input type="text" id="adSoyad" name="adSoyad" required minlength="3" maxlength="60" autocomplete="name" aria-describedby="adSoyadHata">
+              <p class="alan-hata" id="adSoyadHata" aria-live="polite"></p>
+            </div>
+            <div class="form-alan">
+              <label for="eposta">E-posta *</label>
+              <input type="email" id="eposta" name="eposta" required autocomplete="email" aria-describedby="epostaHata">
+              <p class="alan-hata" id="epostaHata" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="form-satir">
+            <div class="form-alan">
+              <label for="konu">Konu *</label>
+              <select id="konu" name="konu" required aria-describedby="konuHata">
+                <option value="">Seçiniz…</option>
+                <option value="oneri">Yer önerisi</option>
+                <option value="soru">Gezi planı sorusu</option>
+                <option value="hata">Hatalı bilgi bildirimi</option>
+                <option value="diger">Diğer</option>
+              </select>
+              <p class="alan-hata" id="konuHata" aria-live="polite"></p>
+            </div>
+            <div class="form-alan">
+              <label for="ziyaretTarihi">Planlanan ziyaret tarihi</label>
+              <input type="date" id="ziyaretTarihi" name="ziyaretTarihi" aria-describedby="ziyaretTarihiHata">
+              <p class="alan-hata" id="ziyaretTarihiHata" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="form-alan">
+            <label for="mesaj">Mesajınız *</label>
+            <textarea id="mesaj" name="mesaj" required minlength="20" maxlength="500" aria-describedby="mesajHata karakterSayaci"></textarea>
+            <span class="karakter-sayaci" id="karakterSayaci">0 / 500</span>
+            <p class="alan-hata" id="mesajHata" aria-live="polite"></p>
+          </div>
+
+          <div class="form-alan onay-alan">
+            <input type="checkbox" id="onay" name="onay" required aria-describedby="onayHata">
+            <label for="onay">Bilgilerimin yalnızca bu mesaja yanıt vermek için kullanılmasını kabul ediyorum. *</label>
+            <p class="alan-hata" id="onayHata" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="dugme">Mesajı gönder</button>
+          <p class="taslak-bilgi" id="taslakBilgisi" aria-live="polite"></p>
+          <p class="form-bildirim form-bildirim--basari" id="basariMesaji" role="status" tabindex="-1"></p>
+        </form>
+      </section>
+
+      <aside class="iletisim-bilgi" aria-label="İletişim bilgileri">
+        <article>
+          <h3>📍 Adres</h3>
+          <p>Recep Tayyip Erdoğan Üniversitesi, Rize</p>
+        </article>
+        <article>
+          <h3>✉️ E-posta</h3>
+          <p><a href="mailto:alperen11dede@gmail.com">alperen11dede@gmail.com</a></p>
+        </article>
+        <article>
+          <h3>🕘 Yanıt süresi</h3>
+          <p>Mesajlara genellikle 2 iş günü içinde dönüş yapılır.</p>
+        </article>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="kapsayici footer-ic">
+      <p>&copy; <span id="yil">2026</span> Rize Gezi Rehberi </p>
+      <p>Hava durumu: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rize'de gezilecek yerler, yaylalar, yöresel lezzetler ve canlı hava durumu.">
+  <title>Rize Gezi Rehberi | Yaylalar, Vadiler ve Lezzetler</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+ 
+  <script src="js/main.js"></script>
+  <script src="js/anasayfa.js" defer></script>
+</head>
+<body>
+  <a class="icerige-atla" href="#icerik">İçeriğe atla</a>
+
+  <header class="site-header">
+    <div class="kapsayici header-ic">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        Rize Gezi Rehberi
+      </a>
+
+      <button type="button" class="menu-dugme" id="menuDugme" aria-expanded="false" aria-controls="anaMenu" aria-label="Menüyü aç">
+        <span class="menu-cizgi"></span>
+        <span class="menu-cizgi"></span>
+        <span class="menu-cizgi"></span>
+      </button>
+
+      <nav class="ana-menu" id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="mekanlar.html">Gezilecek Yerler</a></li>
+          <li><a href="favoriler.html">Favorilerim <span class="favori-sayac" id="favoriSayac" aria-label="favori sayısı">0</span></a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button type="button" class="tema-dugme" id="temaDugme">🌙 Karanlık mod</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="hero" aria-labelledby="heroBaslik">
+      <div>
+        <h1 id="heroBaslik">Yeşilin ve çayın şehri Rize</h1>
+        <p>Bulutların üzerindeki yaylalardan Fırtına Vadisi'nin taş köprülerine, muhlamadan demli çaya kadar Rize'yi keşfetmeniz için hazırlanmış bir rehber.</p>
+        <a class="dugme" href="mekanlar.html">Gezilecek yerleri keşfet</a>
+      </div>
+    </section>
+
+    <section class="bolum kapsayici" aria-labelledby="havaBaslik">
+      <div class="bolum-baslik">
+        <h2 id="havaBaslik">Rize'de hava şu an</h2>
+      </div>
+      
+      <div class="hava-kutu" id="havaDurumu" aria-live="polite"></div>
+    </section>
+
+    <section class="bolum kapsayici" aria-labelledby="kategoriBaslik">
+      <div class="bolum-baslik">
+        <h2 id="kategoriBaslik">Ne arıyorsunuz?</h2>
+      </div>
+      <div class="kategori-izgara">
+        <a class="kategori-kutu" href="mekanlar.html?kategori=yayla"><span aria-hidden="true">🏡</span>Yaylalar</a>
+        <a class="kategori-kutu" href="mekanlar.html?kategori=doga"><span aria-hidden="true">🌲</span>Doğa</a>
+        <a class="kategori-kutu" href="mekanlar.html?kategori=tarih"><span aria-hidden="true">🏰</span>Tarih &amp; Kültür</a>
+        <a class="kategori-kutu" href="mekanlar.html?kategori=lezzet"><span aria-hidden="true">🍵</span>Lezzetler</a>
+      </div>
+    </section>
+
+    <section class="bolum kapsayici" aria-labelledby="oneCikanBaslik">
+      <div class="bolum-baslik">
+        <h2 id="oneCikanBaslik">Öne çıkanlar</h2>
+        <a href="mekanlar.html">Tümünü gör →</a>
+      </div>
+      <!-- Kartlar data/data.json'dan createElement ile oluşturulur -->
+      <div class="kart-izgara" id="oneCikanlar" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="kapsayici footer-ic">
+      <p>&copy; <span id="yil">2026</span> Rize Gezi Rehberi </p>
+      <p>Hava durumu: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></p>
+    </div>
+  </footer>
+</body>
+</html>
