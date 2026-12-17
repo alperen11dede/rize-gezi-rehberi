@@ -1,0 +1,132 @@
+# Rize Gezi Rehberi
+
+> **Canlı site:** https://alperen11dede.github.io/rize-gezi-rehberi/  
+> **GitHub deposu:** https://github.com/alperen11dede/rize-gezi-rehberi
+
+CEN303 Web Mobil Programlama dersi final projesi.  
+**Hazırlayan:** Alperen Dedeoğlu · **Öğrenci No:** 231401056
+
+## Sitenin amacı
+
+Rize'ye gelecek gezginler için yaylaları, doğa rotalarını, tarihi yerleri ve yöresel lezzetleri bir arada sunan, telefonda da rahat kullanılabilen bir gezi rehberi. Site hiçbir çerçeve veya kütüphane kullanmadan yalnızca **HTML, CSS ve JavaScript** ile yazıldı. Yalnızca Google Fonts'tan yazı tipi alınıyor.
+
+## Sayfalar
+
+| Sayfa | Açıklama |
+|---|---|
+| `index.html` | Ana sayfa: tanıtım alanı, Open-Meteo'dan **canlı Rize hava durumu** (şu an + 3 gün), kategori kısayolları, öne çıkan yerler |
+| `mekanlar.html` | Tüm yerlerin listesi: **anlık arama**, kategori filtresi, sıralama. `?kategori=yayla` gibi bağlantıları destekler |
+| `detay.html?id=...` | Seçilen yerin ayrıntıları, en iyi ziyaret zamanı, gezgin ipucu, haritada gör bağlantısı, benzer yerler |
+| `favoriler.html` | Kalp simgesiyle kaydedilen yerler (localStorage). Bir favori çıkarıldığında kartı anında listeden kalkar |
+| `iletisim.html` | JavaScript ile doğrulanan iletişim formu, otomatik taslak kaydı, karakter sayacı |
+
+## Klasör yapısı
+
+```
+rize-gezi-rehberi/
+├── index.html  mekanlar.html  detay.html  favoriler.html  iletisim.html
+├── css/style.css
+├── js/
+│   ├── main.js        # ortak: tema, menü, favoriler, fetch, kart oluşturma
+│   ├── anasayfa.js    # hava durumu API + öne çıkanlar
+│   ├── mekanlar.js    # arama / filtre / sıralama
+│   ├── detay.js       # tekil yer sayfası
+│   ├── favoriler.js   # favori listesi
+│   └── iletisim.js    # form doğrulama + taslak
+├── data/data.json     # 17 yerin verisi
+└── img/               # logo, ana sayfa fotoğrafı, yedek çizimler, ekran görüntüleri
+```
+
+## Gereksinimlerin karşılandığı yerler
+
+| Gereksinim | Açıklama | Konum |
+|---|---|---|
+| **HTML** | | |
+| En az 3 sayfa + ortak menü | 5 sayfa: `index.html`, `mekanlar.html`, `detay.html`, `favoriler.html`, `iletisim.html`; aynı `<nav>` hepsinde | `index.html`, 33. satır |
+| Anlamsal etiketler | header, nav, main, section, article, aside, footer | `index.html`, 20. satır; `iletisim.html`, 107. satır |
+| meta viewport | Tüm sayfalarda | `index.html`, 5. satır |
+| Doğrulama nitelikli form | required, minlength, maxlength, type="email" | `iletisim.html`, 64. satır |
+| Anlamlı alt metni | Her görselin `alt` değeri `data.json` içinde; JS ile atanır | `js/main.js`, 211. satır |
+| **CSS** | | |
+| Tek harici stil dosyası | `css/style.css` | tüm sayfalarda `<link rel="stylesheet">` |
+| CSS değişkenleri (:root) | Renk, boşluk, yazı tipi, gölge | `css/style.css`, 8. satır |
+| Flexbox | Üst menü, kart içi, araç çubuğu | `css/style.css`, 149. satır |
+| CSS Grid | Kart ızgarası, hava kutusu, detay ve iletişim düzeni | `css/style.css`, 396. satır |
+| Medya sorgusu 1 (tablet ≥600px) |  | `css/style.css`, 919. satır |
+| Medya sorgusu 2 (masaüstü ≥960px) |  | `css/style.css`, 959. satır |
+| Mobilde açılır/kapanır menü | `.ana-menu` / `.ana-menu.acik` | `css/style.css`, 222. satır |
+| Geçiş (transition) | Kartlar, düğmeler, menü | `css/style.css`, 410. satır |
+| Animasyon (@keyframes) | Hero, kart belirme, yükleniyor çarkı, kalp atışı | `css/style.css`, 353. satır |
+| :hover ve :focus |  | `css/style.css`, 414. satır; `css/style.css`, 101. satır |
+| Karanlık mod renkleri |  | `css/style.css`, 37. satır |
+| **JavaScript: DOM ve olaylar** | | |
+| Harici .js, satır içi olay yok | `js/` klasörü; hiçbir HTML'de `onclick` yok | — |
+| Olay: click | Hamburger menü | `js/main.js`, 259. satır |
+| Olay: keydown | Esc ile menüyü kapatma | `js/main.js`, 264. satır |
+| Olay: input | Anlık arama | `js/mekanlar.js`, 75. satır |
+| Olay: change | Sıralama | `js/mekanlar.js`, 98. satır |
+| Olay: submit | Form gönderimi | `js/iletisim.js`, 115. satır |
+| Olay: focusout / özel olay | Alan doğrulama / `favoriDegisti` | `js/iletisim.js`, 107. satır; `js/favoriler.js`, 42. satır |
+| createElement ile dinamik öğe | Mekan kartı | `js/main.js`, 204. satır |
+| Arama ve filtreleme | Metin + kategori + sıralama | `js/mekanlar.js`, 29. satır |
+| classList ile görünüm | Karanlık mod, menü, aktif filtre, favori kalbi | `js/main.js`, 58. satır; `js/main.js`, 253. satır |
+| **JavaScript: veri** | | |
+| fetch + async/await (data.json) | `data/data.json` | `js/main.js`, 128. satır |
+| fetch + async/await (API) | Open-Meteo hava durumu | `js/anasayfa.js`, 93. satır |
+| Yükleniyor / hata durumu | Çark + "Tekrar dene" düğmesi | `js/main.js`, 147. satır |
+| localStorage | Tema, favoriler, form taslağı | `js/main.js`, 36. satır; `js/iletisim.js`, 66. satır |
+| **JavaScript: form** | | |
+| preventDefault ile JS doğrulama |  | `js/iletisim.js`, 116. satır |
+| Hata mesajı alanın yanında | Her alanın altında `<p id="...Hata">` | `js/iletisim.js`, 50. satır |
+| Başarılı gönderim bildirimi |  | `js/iletisim.js`, 130. satır |
+| **Güvenli kodlama** | | |
+| Kullanıcı girdisi textContent ile | Arama metni ve form adı; projede `innerHTML` kullanılmadı | `js/mekanlar.js`, 53. satır |
+| API anahtarı yok | Open-Meteo anahtarsız çalışır | `js/anasayfa.js`, 9. satır |
+
+## Kullanılan API
+
+**Open-Meteo Forecast API** (https://open-meteo.com): ücretsiz ve **API anahtarı gerektirmez**. Rize merkez koordinatları (41.02, 40.52) için anlık sıcaklık, hissedilen sıcaklık, nem, rüzgâr ve 3 günlük tahmin çekilir. İstek 8 saniyede yanıt vermezse `AbortController` ile iptal edilir ve ekranda hata mesajıyla birlikte "Tekrar dene" düğmesi gösterilir.
+
+Proje verisi `data/data.json` dosyasından `fetch` ile okunur.
+
+## Ek özellikler (asgari gereksinimlerin ötesinde)
+
+- 5 sayfa (en az 3 isteniyordu); detay sayfası URL parametresiyle (`URLSearchParams`) çalışır
+- Karanlık mod tercihi sayfa çizilmeden uygulanır, açılışta ekran beyaz parlamaz
+- Favori sayacı menüde canlı güncellenir; sayfalar arası iletişim için özel olay (`CustomEvent`) kullanılır
+- Form taslağı otomatik kaydedilir ve geri yüklenir; mesaj alanında karakter sayacı var
+- Erişilebilirlik: "içeriğe atla" bağlantısı, `aria-expanded` / `aria-pressed` / `aria-live` nitelikleri, klavye odak halkaları, Esc ile menü kapatma, `prefers-reduced-motion` desteği
+- Kategori filtresi adres çubuğuna yazılır, filtrelenmiş liste bağlantı olarak paylaşılabilir
+- Bir yerin fotoğrafı yüklenemezse kategorisine uygun yerel çizim otomatik gösterilir (`gorselYedeginiAyarla`)
+
+## Ekran görüntüleri
+
+| Telefon | Masaüstü |
+|---|---|
+| ![Ana sayfa – telefon](img/ekran-goruntuleri/telefon-index.png) | ![Ana sayfa – masaüstü](img/ekran-goruntuleri/masaustu-index.png) |
+| ![Yerler – telefon](img/ekran-goruntuleri/telefon-mekanlar.png) | ![Yerler – masaüstü](img/ekran-goruntuleri/masaustu-mekanlar.png) |
+| ![Detay – telefon](img/ekran-goruntuleri/telefon-detay.png) | ![Detay – masaüstü](img/ekran-goruntuleri/masaustu-detay.png) |
+| ![Favoriler – telefon](img/ekran-goruntuleri/telefon-favoriler.png) | ![Favoriler – masaüstü](img/ekran-goruntuleri/masaustu-favoriler.png) |
+| ![İletişim – telefon](img/ekran-goruntuleri/telefon-iletisim.png) | ![İletişim – masaüstü](img/ekran-goruntuleri/masaustu-iletisim.png) |
+
+## Görseller ve kaynakları
+
+| Görsel | Kaynak |
+|---|---|
+| Logo (`img/logo.svg`) | Claude (yapay zekâ) ile SVG olarak çizildi |
+| Ana sayfa arka planı (`img/rize-hero.jpg`) | KAYNAK_YAZILACAK |
+| Yer fotoğrafları (`data/data.json` → `gorsel`) | İnternetten bağlantı ile kullanıldı: KAYNAK_YAZILACAK |
+| Yedek çizimler (`img/doga.svg`, `yayla.svg`, `tarih.svg`, `lezzet.svg`) | Claude (yapay zekâ) ile SVG olarak çizildi |
+
+## Yerelde çalıştırma
+
+`fetch` ile `data.json` okunduğu için dosyayı çift tıklayarak (`file://`) açmak çalışmayabilir. VS Code'da **Live Server** eklentisiyle `index.html` açılmalı ya da klasörde `python -m http.server` çalıştırılmalıdır.
+
+## Yapay zekâ kullanım beyanı
+
+Bu projede **Claude (Anthropic)** yapay zekâ aracından yararlanılmıştır:
+
+- **Nerede:** Sayfa iskeleti, `css/style.css`, `js/` klasöründeki dosyaların ilk sürümü, `data/data.json` metin içeriği, logo ve `img/` içindeki SVG çizimler ve bu README'nin taslağı.
+- **Nasıl:** Ödev yönergesi araca verilip "şehir gezi rehberi" konusuyla tüm gereksinimleri karşılayan bir site istendi. Üretilen kod tarafımdan satır satır incelendi, tarayıcıda telefon ve masaüstü görünümünde test edildi ve düzenlendi.
+- **Kendi yaptığım değişiklikler:** Renk teması (`:root` değişkenleri), ana sayfa arka plan fotoğrafı, yer fotoğrafları, iletişim bilgileri ve alt bilgi metni.
+- Mekan bilgileri genel tanıtım amaçlıdır; ziyaret öncesinde güncel durum resmî kaynaklardan kontrol edilmelidir.
