@@ -12,7 +12,7 @@
       "aciklama": "Ayder, yeşilin her tonunu bir arada görebileceğiniz, ahşap yayla evleri ve sisli sabahlarıyla ünlü bir yayladır. Yaylanın girişindeki şelaleler, termal kaplıcalar ve Kaçkar yürüyüş rotalarına başlangıç noktası olması onu her mevsim popüler kılar. Mayıs ayındaki geleneksel yayla şenliklerinde horon ve tulum sesleri eksik olmaz.",
       "enIyiZaman": "Mayıs – Ekim",
       "ipucu": "Hafta sonları kalabalık olur; sabah erken saatlerde gidip öğleden sonra kaplıcada dinlenebilirsiniz.",
-      "gorsel": "https://avatars.mds.yandex.net/get-altay/17637863/2a0000019c5dbf7bb8ffa177668d04d72416/L_height",
+      "gorsel": "img/mekanlar/ayder-yaylasi.jpg",
       "alt": "Ayder Yaylası'ndan yeşil yamaçlar ve yayla evleri"
     },
     {
@@ -25,7 +25,7 @@
       "aciklama": "Zilkale, Fırtına Deresi'ne hâkim bir kayalığın üzerine kurulmuş, Orta Çağ'dan kalma bir kaledir. Sık ormanların arasından birden beliren taş duvarları, vadinin en fotoğraflanan manzaralarından birini oluşturur. Kaleye Çamlıhemşin – Ayder yolundan ayrılan dar bir yol ile ulaşılır.",
       "enIyiZaman": "Haziran – Eylül",
       "ipucu": "Yol dar ve virajlıdır; kendi aracınızla gidiyorsanız yavaş ve dikkatli sürün.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgvFY4xPyI3tG1QkFXH5iRU2myRvuygIopnZztux1VHA&s=10",
+      "gorsel": "img/mekanlar/zilkale.jpg",
       "alt": "Fırtına Vadisi'nde kayalık üzerindeki Zilkale"
     },
     {
@@ -38,7 +38,7 @@
       "aciklama": "Kaçkar Dağları'ndan doğan Fırtına Deresi, adını hak eden hızlı akışıyla vadinin boyunca ilerler. Vadi; rafting parkurları, derenin üzerine kurulmuş taş kemer köprüler ve sık ormanlarla çevrili yürüyüş yollarıyla doğa tutkunlarının gözdesidir.",
       "enIyiZaman": "Mayıs – Eylül",
       "ipucu": "Rafting için lisanslı işletmeleri tercih edin; derenin debisi bahar aylarında yükselir.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRulRNKL2-Sdw_kle86OoSGDBcafoCSUO7Nbx6-aUiZpA&s=10",
+      "gorsel": "img/mekanlar/firtina-vadisi.jpg",
       "alt": "Ormanlar arasından akan Fırtına Deresi"
     },
     {
@@ -51,7 +51,7 @@
       "aciklama": "Fırtına Deresi boyunca sıralanan tek kemerli taş köprüler, bölgenin taş ustalığını yansıtan en güzel örneklerdir. Yosun tutmuş taşları ve dereyle kurdukları uyumla her biri ayrı bir manzara sunar. Vadi yolunda ilerlerken birçoğunu yakından görebilirsiniz.",
       "enIyiZaman": "Nisan – Ekim",
       "ipucu": "Köprülerin taşları yağmurdan sonra kaygan olur; uygun ayakkabı giyin.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPaMsKAqeTyCluMxLlAgnTYBRXgR97Kp3OAiLwQqWSJQ&s=10",
+      "gorsel": "img/mekanlar/tas-kopruler.jpg",
       "alt": "Fırtına Deresi üzerindeki tarihi taş kemer köprü"
     },
     {
@@ -64,7 +64,7 @@
       "aciklama": "Palovit Şelalesi, Çamlıhemşin'in iç kesimlerinde, ormanla kaplı yamaçlardan dökülen güçlü bir şelaledir. Yolun bir kısmı toprak olsa da ulaştığınızda suyun sesi ve serinliği yorgunluğu unutturur.",
       "enIyiZaman": "Haziran – Eylül",
       "ipucu": "Yolun bir kısmı stabilize; arazi aracı veya yerel tur tercih edebilirsiniz.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNAOU7w0Z0oULde9LWZSUNYQC4Aa6Qpdpfo5EbpdQFlQ&s=10",
+      "gorsel": "img/mekanlar/palovit-selalesi.jpg",
       "alt": "Ormanlık yamaçtan dökülen Palovit Şelalesi"
     },
     {
@@ -77,7 +77,7 @@
       "aciklama": "Kaçkar Dağları Milli Parkı içinde yer alan Kaçkar Dağı, deneyimli dağcılar için zirve tırmanışı, daha az deneyimli gezginler için ise buzul gölleri ve yayla geçişleriyle dolu rotalar sunar. Yazın bile hava çok hızlı değişebilir.",
       "enIyiZaman": "Temmuz – Ağustos",
       "ipucu": "Zirve tırmanışını rehber eşliğinde yapın ve mutlaka hava tahminini kontrol edin.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPDIY9yIdP0DcAiFjRy81ZQyq79oA8pFGry4pLCvDhfA&s=10",
+      "gorsel": "img/mekanlar/kackar-dagi.jpg",
       "alt": "Kaçkar Dağları'nın zirveleri"
     },
     {
@@ -90,7 +90,7 @@
       "aciklama": "Çağlayan Vadisi, Fındıklı ilçesinden içeri doğru uzanan, berrak suyu ve yeşil yamaçlarıyla daha sakin bir doğa deneyimi arayanlar için ideal bir rotadır. Dere kenarında piknik yapmak ve köy yollarında yürümek için uygundur.",
       "enIyiZaman": "Mayıs – Ekim",
       "ipucu": "Sahil yolundan kısa bir sapmayla ulaşılır; Ayder dönüşü rotanıza ekleyebilirsiniz.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnCTrGz1QELzBNnQtCPRY45Ti4CzMZNLMrMlDGeDnwTQ&s=10",
+      "gorsel": "img/mekanlar/caglayan-vadisi.jpg",
       "alt": "Fındıklı'daki Çağlayan Vadisi ve deresi"
     },
     {
@@ -103,7 +103,7 @@
       "aciklama": "Şehrin hemen yukarısındaki tepede yer alan Rize Kalesi, hem tarihi dokusu hem de liman ve deniz manzarasıyla şehir turunun vazgeçilmez durağıdır. Kalenin çevresindeki çay bahçelerinde manzaraya karşı çay içebilirsiniz.",
       "enIyiZaman": "Tüm yıl",
       "ipucu": "Gün batımında gidin; şehir ışıklarının yanışını izlemek için harika bir nokta.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcHZddm3Aarj5R23vHqQN6h08_zVcN1o-FxWf7Bb3Ylg&s=10",
+      "gorsel": "img/mekanlar/rize-kalesi.jpg",
       "alt": "Şehre tepeden bakan Rize Kalesi"
     },
     {
@@ -116,7 +116,7 @@
       "aciklama": "Şehir merkezinin üzerindeki yamaçta yer alan bu botanik bahçe, Rize'nin çay kültürünü yakından tanımak için en kolay adrestir. Çay bitkilerinin arasında yürüyebilir, manzaraya karşı ince belli bardakta demli çayınızı yudumlayabilirsiniz.",
       "enIyiZaman": "Tüm yıl",
       "ipucu": "Yürüyerek çıkmak yorucu olabilir; merkezden taksi ile birkaç dakikada ulaşılır.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-JPwgJyENJhKyUHhCpB7mgYZlmATyVPQQhluyzdMLnA&s=10",
+      "gorsel": "img/mekanlar/ziraat-cay-bahcesi.jpg",
       "alt": "Ziraat Botanik Çay Bahçesi'nde çay bitkileri"
     },
     {
@@ -129,7 +129,7 @@
       "aciklama": "Pokut Yaylası, özellikle sabahları altınızda uzanan bulut denizi manzarasıyla tanınır. Geleneksel ahşap yayla evleri, geniş çayırlar ve yakınındaki Sal Yaylası'na uzanan yürüyüş yolu ile fotoğrafçıların gözdesidir.",
       "enIyiZaman": "Haziran – Eylül",
       "ipucu": "Bulut denizini görmek için gün doğumunda orada olun; konaklamayı önceden ayırtın.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiV0iuMVwNg5UXe3myX9WM1Coew9FtLn-fNpIVZOXmHw&s=10",
+      "gorsel": "img/mekanlar/pokut-yaylasi.jpg",
       "alt": "Bulutların üzerindeki Pokut Yaylası evleri"
     },
     {
@@ -142,7 +142,7 @@
       "aciklama": "Sal Yaylası, taş ve ahşap evlerden oluşan dokusunu büyük ölçüde korumuş bir yayladır. Pokut'tan yapılacak orman içi yürüyüşle ulaşmak, rotanın en keyifli kısmıdır.",
       "enIyiZaman": "Haziran – Eylül",
       "ipucu": "Pokut – Sal yürüyüşü için su ve yağmurluk almayı unutmayın.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOuKyP9eSyMvtGw-SFW7zuH4Xht7ZOKmSWZBKXNLuifg&s=10",
+      "gorsel": "img/mekanlar/sal-yaylasi.jpg",
       "alt": "Sal Yaylası'ndaki ahşap ve taş evler"
     },
     {
@@ -155,7 +155,7 @@
       "aciklama": "Gito Yaylası, Kaçkar silsilesine bakan geniş çayırları ve sisle oyunlaşan manzarasıyla yayla turlarının sık uğranan duraklarından biridir.",
       "enIyiZaman": "Temmuz – Ağustos",
       "ipucu": "Yüksek rakım nedeniyle yazın bile akşamları serin olur; kalın giysi alın.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuENcQgduWOCBDY8HOE_b0HufoGcZkzS48fEtahhDu6Q&s=10",
+      "gorsel": "img/mekanlar/gito-yaylasi.jpg",
       "alt": "Gito Yaylası'nın sisli çayırları"
     },
     {
@@ -168,7 +168,7 @@
       "aciklama": "İkizdere ilçesindeki Anzer Yaylası, yaz aylarında çayırlarını kaplayan yüzlerce çiçek türü ve bu çiçeklerden elde edilen değerli Anzer balıyla tanınır. Sakin atmosferi, kalabalıktan kaçmak isteyenler için idealdir.",
       "enIyiZaman": "Temmuz – Ağustos",
       "ipucu": "Bal satın alırken güvenilir üreticileri tercih edin.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3JILzFaX3JN4TDmsHrrINyGdh6MI-87IeA49SiKgUg&s=10",
+      "gorsel": "img/mekanlar/anzer-yaylasi.jpg",
       "alt": "Çiçekli çayırlarıyla Anzer Yaylası"
     },
     {
@@ -181,7 +181,7 @@
       "aciklama": "Muhlama (kuymak), tereyağında kavrulan mısır ununa eriyen ve uzayan peynirin eklenmesiyle yapılır. Sıcak sıcak, bakır sahanda ve yanında mısır ekmeğiyle servis edilir. Özellikle yayla kahvaltılarının yıldızıdır.",
       "enIyiZaman": "Tüm yıl",
       "ipucu": "Sahan soğumadan yiyin; peynirin uzaması lezzetin işaretidir.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV1gaOoolJRdlPCNFIe7bUBoZx3RX6Ft61mO-6nT0lFg&s=10",
+      "gorsel": "img/mekanlar/muhlama.jpg",
       "alt": "Sahanda servis edilen muhlama"
     },
     {
@@ -194,7 +194,7 @@
       "aciklama": "Kılçıkları ayıklanmış hamsiler tepsiye dizilir, içine iç pilav konur ve üzeri yine hamsiyle kapatılarak fırında pişirilir. Hamsinin bol olduğu kış aylarında en lezzetli halini alır.",
       "enIyiZaman": "Kasım – Şubat",
       "ipucu": "Hamsi sezonunda taze balık kullanan esnaf lokantalarında deneyin.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-yTWAK24BwxgCk8dmPFvSPE_eidHnETLpls5eIPSwqA&s=10",
+      "gorsel": "img/mekanlar/hamsili-pilav.jpg",
       "alt": "Fırından çıkmış hamsili pilav"
     },
     {
@@ -207,7 +207,7 @@
       "aciklama": "Laz böreği, adına rağmen bir tatlıdır: tereyağlı ince yufkaların arasına muhallebi konur, fırında pişirilir ve şerbetlenir. Sıcak ya da ılık servis edildiğinde en güzel halini alır.",
       "enIyiZaman": "Tüm yıl",
       "ipucu": "Yanında demli bir Rize çayı ile tüketin.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJcNNy4uLIV3cz3q4q7xhyY0Vrn74VJSH-Zjx75vOE4w&s=10",
+      "gorsel": "img/mekanlar/laz-boregi.jpg",
       "alt": "Bir porsiyon Laz böreği tatlısı"
     },
     {
@@ -220,7 +220,7 @@
       "aciklama": "Karadeniz mutfağının temel taşlarından karalahana, bu çorbada fasulye ve mısır unuyla buluşur. Serin ve yağmurlu Rize günlerinde içinizi ısıtacak yöresel bir lezzettir.",
       "enIyiZaman": "Ekim – Mart",
       "ipucu": "Yanında mısır ekmeği isteyin.",
-      "gorsel": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStCMU89G6tbivIrqV5nA_D90bEn6pFObrtckQxfroFwA&s=10",
+      "gorsel": "img/mekanlar/karalahana-corbasi.jpg",
       "alt": "Kâsede karalahana çorbası"
     }
   ]
